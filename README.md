@@ -37,12 +37,6 @@ El sistema busca optimizar los procesos de atención al ciudadano, mejorar la or
 - [Documento de historias de usuario] https://docs.google.com/document/d/1NGmsTGJSh9oD6vM57Lx_v-Zzyxmx7WSW/edit?usp=sharing&ouid=106361799790165631435&rtpof=true&sd=true
 - [Tablero Kanban – Miro] https://miro.com/welcomeonboard/ZENMV3ZSeTRrWVphaS9tMjdJSFhFcHJoTjVFQzVScHZWa2JyTGxRbFJkSUpxaU5odlYzbW90dGo0UmdNN0oxa2gzaE1rUHNnZktibk43aGhvR1JBZUFMSnRiUE0yclJzTTVDUmVSdG8yVFdnNWZlM0kwTVlmQVBlY2s2Y1BXeHJ3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=659042359064
 
-## Gestión de casos
-
-Para instalar o actualizar el módulo de gestión de casos sin eliminar los datos existentes, consultar las instrucciones del archivo [README_GESTION_CASOS.md](README_GESTION_CASOS.md).
-
-**Importante:** No ejecutar instrucciones de demostración que puedan eliminar información de una base de datos existente.
-
 ## Recuperación de contraseñas
 
 El sistema permite a los ciudadanos recuperar su contraseña mediante un enlace de verificación enviado a su correo electrónico.
