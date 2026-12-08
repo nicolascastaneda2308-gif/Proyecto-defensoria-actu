@@ -1,89 +1,71 @@
-> **Actualización:** Para instalar o actualizar la gestión de casos sin borrar datos, sigue [README_GESTION_CASOS.md](README_GESTION_CASOS.md). Las instrucciones anteriores de demostración no deben ejecutarse sobre una base existente.
+# Sistema de Gestión de PQRS – Defensoría del Pueblo
 
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+## Descripción del proyecto
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+El presente proyecto formativo tiene como finalidad desarrollar un sistema de información web que facilite la radicación, gestión, consulta y seguimiento de las peticiones, quejas, reclamos y solicitudes de los ciudadanos ante la Defensoría del Pueblo.
 
-## About Laravel
+El sistema busca optimizar los procesos de atención al ciudadano, mejorar la organización de la información y facilitar la gestión de casos por parte de los funcionarios y administradores.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Funcionalidades del sistema
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- Registro e inicio de sesión de ciudadanos.
+- Recuperación de contraseñas.
+- Gestión de usuarios, roles y permisos.
+- Radicación de peticiones y quejas.
+- Carga y descarga de archivos adjuntos.
+- Consulta y seguimiento de solicitudes.
+- Asignación de casos a funcionarios.
+- Gestión de áreas y estados.
+- Generación de reportes.
+- Notificaciones.
+- Modo claro y oscuro.
+- Diseño adaptable a diferentes dispositivos.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Tecnologías utilizadas
 
-## Learning Laravel
+- Laravel.
+- PHP.
+- MySQL.
+- HTML5.
+- CSS3.
+- JavaScript.
+- Bootstrap.
+- Git y GitHub.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Documentación del proyecto formativo
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- [Documento de historias de usuario] https://docs.google.com/document/d/1NGmsTGJSh9oD6vM57Lx_v-Zzyxmx7WSW/edit?usp=sharing&ouid=106361799790165631435&rtpof=true&sd=true
+- [Tablero Kanban – Miro] https://miro.com/welcomeonboard/ZENMV3ZSeTRrWVphaS9tMjdJSFhFcHJoTjVFQzVScHZWa2JyTGxRbFJkSUpxaU5odlYzbW90dGo0UmdNN0oxa2gzaE1rUHNnZktibk43aGhvR1JBZUFMSnRiUE0yclJzTTVDUmVSdG8yVFdnNWZlM0kwTVlmQVBlY2s2Y1BXeHJ3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=659042359064
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## Gestión de casos
 
-## Agentic Development
+Para instalar o actualizar el módulo de gestión de casos sin eliminar los datos existentes, consultar las instrucciones del archivo [README_GESTION_CASOS.md](README_GESTION_CASOS.md).
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+**Importante:** No ejecutar instrucciones de demostración que puedan eliminar información de una base de datos existente.
 
-```bash
-composer require laravel/boost --dev
+## Recuperación de contraseñas
 
-php artisan boost:install
-```
+El sistema permite a los ciudadanos recuperar su contraseña mediante un enlace de verificación enviado a su correo electrónico.
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+El servicio de correo utiliza SMTP de Gmail y requiere una contraseña de aplicación configurada en el archivo `.env`.
 
-## Contributing
+Por motivos de seguridad, las credenciales y los archivos confidenciales no se incluyen en este repositorio.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Información académica
 
-## Code of Conduct
+| Información | Descripción |
+|---|---|
+| Aprendiz | Nicolás Castañeda |
+| Instructora | Nidia Zoraida Nieto Hernández |
+| Programa | Análisis y Desarrollo de Software (ADSO) |
+| Institución | Servicio Nacional de Aprendizaje (SENA) |
+| Proyecto | Sistema de Gestión de PQRS – Defensoría del Pueblo |
+| Año | 2026 |
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Licencia
 
-## Security Vulnerabilities
+El proyecto utiliza el framework Laravel, distribuido bajo la licencia MIT.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-## Recuperación de contraseña de ciudadanos
-
-En el inicio de sesión de ciudadanos aparecen los botones **Registrar usuario** y **Olvidé mi contraseña**.
-
-El flujo es:
-1. El ciudadano escribe su correo.
-2. Laravel genera un token de recuperación y envía un enlace por correo.
-3. El enlace abre el formulario para crear una nueva contraseña.
-4. La nueva contraseña se guarda de forma segura y el token queda invalidado.
-
-### Base de datos
-Ejecuta una vez:
-
-```bash
-php artisan migrate
-```
-
-### Correo Gmail
-El proyecto usa SMTP de Gmail. Debes tener una **contraseña de aplicación** de Google para `MAIL_PASSWORD` (no la contraseña normal de Gmail).
-
-Después de cambiar `.env`, ejecuta:
-
-```bash
-php artisan config:clear
-php artisan cache:clear
-```
-
-Para probar el enlace sin enviar correo, temporalmente puedes usar `MAIL_MAILER=log`; el enlace aparecerá en `storage/logs/laravel.log`.
+Proyecto desarrollado con fines académicos y formativos.
