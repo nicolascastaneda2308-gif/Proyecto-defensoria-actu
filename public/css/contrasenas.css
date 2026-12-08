@@ -1,0 +1,39 @@
+/* Solo oculta el ojo nativo cuando el control propio está disponible. */
+.campo-contrasena input::-ms-reveal,
+.campo-contrasena input::-ms-clear {
+    display: none;
+}
+.campo-contrasena {
+    flex-wrap: nowrap;
+}
+.campo-contrasena > .form-control {
+    min-width: 0;
+}
+.campo-contrasena .alternar-contrasena {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 46px;
+    min-height: 44px;
+    color: #183b56;
+    background: #fff;
+    border-color: var(--bs-border-color, #dee2e6);
+}
+.campo-contrasena .alternar-contrasena:hover,
+.campo-contrasena .alternar-contrasena[aria-pressed="true"] {
+    color: #0f2d42;
+    background: #eaf8f7;
+    border-color: #159a9c;
+}
+.campo-contrasena .alternar-contrasena:focus-visible {
+    outline: 2px solid #183b56;
+    outline-offset: 2px;
+    z-index: 6;
+}
+.campo-contrasena .ojo-oculto,
+.campo-contrasena [aria-pressed="true"] .ojo-visible {
+    display: none;
+}
+.campo-contrasena [aria-pressed="true"] .ojo-oculto {
+    display: block;
+}
